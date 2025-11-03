@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/.well-known/x402",
+      "destination": "/api/x402"
+    }
+  ]
+}
